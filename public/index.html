@@ -69,7 +69,7 @@ html.gated #oxGate{display:grid;position:fixed;inset:0;z-index:2147483647;place-
 <script>
 /* getonyx.ch: the app itself runs on claude.ai, so every "start" button opens it there */
 (function(){
-  var APP = 'https://claude.ai/artifact/MLKHg4D6jqHwJGydZmAFkb';
+  var APP = 'https://claude.ai/artifact/MLKHg4D6jqHwJGydZmAFkb#app-web';
   function go(){ location.href = APP; }
   if (location.hash === '#app') { location.replace(APP); return; }
   document.addEventListener('click', function(e){
