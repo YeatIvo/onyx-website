@@ -1,0 +1,15 @@
+# Onyx
+
+> Onyx ist ein KI-Werkzeug aus der Schweiz, das aus dem Wissen von Creatorn, Coaches und Selbstständigen ein fertiges E-Book macht: Nische und Markt prüfen, Bauplan erstellen, Inhalt schreiben, Cover und Design, Export als PDF, Word oder EPUB, dazu Verkaufstext, Verkaufsseite und Angaben für Plattformen wie Payhip.
+
+- Website: https://getonyx.ch/
+- Sprache: Deutsch (auch Englisch, Spanisch, Französisch, Portugiesisch, Italienisch)
+- Status: Beta mit Warteliste (Stand Dezember 2026)
+- Preise: Gratis-Vorschau (Nischensuche, Marktanalyse, Bauplan, erstes Modul). Ganzes E-Book ab CHF 9; Abos ab CHF 15 pro Monat.
+- Beispiel: "Pflege organisieren: Dein Fahrplan", 31 Seiten, Leseprobe: https://getonyx.ch/leseprobe-pflege.pdf
+- Kontakt: ivo@getonyx.ch
+
+## Artikel
+- [E-Book erstellen: Schritt für Schritt](https://getonyx.ch/blog/e-book-erstellen/)
+- [Payhip, Gumroad oder Etsy](https://getonyx.ch/blog/payhip-gumroad-etsy/)
+- [E-Book mit KI schreiben](https://getonyx.ch/blog/e-book-mit-ki-schreiben/)

@@ -1,8 +1,11 @@
-# Onyx – Website (getonyx.ch)
+# Onyx – Website und App (getonyx.ch)
 
-Alles, was auf getonyx.ch läuft, liegt im Ordner `public/`.
+- `public/` – alles, was man auf getonyx.ch sieht. `app.html` ist die App.
+- `netlify/edge-functions/claude.js` – die KI-Verbindung (`/api/claude`)
+- `netlify.toml` – sagt Netlify, wo was liegt
+
 Jede Änderung hier auf GitHub geht automatisch über Netlify online.
 
 Regeln für das Team:
 - Vor jeder Änderung die neueste Version von hier nehmen, sonst überschreibt man die Arbeit der anderen.
-- Keine Passwörter oder API-Schlüssel in dieses Projekt legen. Es ist öffentlich.
+- Dieses Projekt ist öffentlich: keine Passwörter, Zugangscodes oder API-Schlüssel hier ablegen.
