@@ -29,22 +29,29 @@ export default async (req) => {
   if (req.method !== 'POST') return json({ error: 'method_not_allowed' }, 405);
 
   const origin = req.headers.get('origin');
-  if (origin && new URL(origin).host !== new URL(req.url).host) return json({ error: 'not_granted' }, 403);
+  let sameSite = !origin;
+  try { sameSite = sameSite || new URL(origin).host === new URL(req.url).host; } catch (e) { sameSite = false; }
+  if (!sameSite) return json({ error: 'not_granted' }, 403);
   if (!who) return json({ error: 'not_granted' }, 401);
   if (!key) return json({ error: 'not_configured' }, 503);
 
   let body;
   try { body = await req.json(); } catch (e) { return json({ error: 'bad_request' }, 400); }
-  const tier = ['quick', 'default', 'complex'].includes(body && body.tier) ? body.tier : 'default';
+  if (!body || typeof body !== 'object') return json({ error: 'bad_request' }, 400);
+  let tier = ['quick', 'default', 'complex'].includes(body && body.tier) ? body.tier : 'default';
+  if (tier === 'complex' && who !== 'team') tier = 'default'; /* the most expensive model only for the team */
   const prompt = body && typeof body.prompt === 'string' ? body.prompt : '';
   if (!prompt || prompt.length > MAX_PROMPT) return json({ error: 'prompt_too_large' }, 400);
   const model = Netlify.env.get('ONYX_MODEL_' + tier.toUpperCase()) || MODELS[tier];
 
-  const upstream = await fetch('https://api.anthropic.com/v1/messages', {
+  let upstream;
+  try {
+  upstream = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'x-api-key': key, 'anthropic-version': '2026-10-21', 'content-type': 'application/json' },
     body: JSON.stringify({ model, max_tokens: MAX_OUT[tier], stream: true, output_config: { effort: EFFORT[tier] }, messages: [{ role: 'user', content: prompt }] })
   });
+  } catch (e) { return json({ error: 'upstream_error' }, 502); }
   if (!upstream.ok) {
     const status = upstream.status, text = await upstream.text();
     console.log('AI error', status, text.slice(0, 500));
@@ -56,4 +63,4 @@ export default async (req) => {
   return new Response(upstream.body, { headers: { 'content-type': 'text/event-stream', 'cache-control': 'no-store' } });
 };
 
-export const config = { path: '/api/claude', rateLimit: { windowLimit: 40, windowSize: 60, aggregateBy: ['ip', 'domain'] } };
+export const config = { path: '/api/claude', rateLimit: { windowLimit: 15, windowSize: 60, aggregateBy: ['ip', 'domain'] } };

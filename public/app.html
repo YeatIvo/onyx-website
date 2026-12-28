@@ -1,10 +1,11 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="icon" href="favicon.ico"><script src="onyx-api.js"></script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#141210}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <style>
 html.gated{overflow:hidden}html.gated body>*:not(#oxGate):not(script):not(style){visibility:hidden}
-#oxGate{display:none}html.gated #oxGate{display:grid;position:fixed;inset:0;z-index:2147483600;place-items:center;grid-template-columns:minmax(0,1fr);padding:24px;overflow:auto;background:#9ccbee url(buch-blau.webp) 100% 50%/cover no-repeat;font:400 17px/1.5 HG,system-ui,sans-serif;color:#0b1e36}
+#oxGate{display:none}html.gated #oxGate{display:grid;position:fixed;inset:0;z-index:2147483600;place-items:center;grid-template-columns:minmax(0,1fr);padding:24px;overflow:auto;background:#9ccbee url(buch-blau.webp) 85% 50%/cover no-repeat;font:400 17px/1.5 HG,system-ui,sans-serif;color:#0b1e36}
 #oxGate .g-card{box-sizing:border-box;width:min(470px,100%);background:#fff;border-radius:24px;padding:clamp(24px,5vw,42px)}#oxGate img{width:118px;height:auto;display:block}#oxGate h1{font:700 clamp(36px,8vw,50px)/1 HG,system-ui,sans-serif;letter-spacing:-.045em;margin:26px 0 12px}#oxGate p{margin:0;color:#33415a}
-#oxGate form{display:flex;gap:8px;margin:22px 0 0}#oxGate input{flex:1;min-width:0;height:54px;padding:0 18px;border-radius:12px;border:1px solid #bccad9;background:#fff;color:#0b1e36;font:500 17px/1.2 HG,system-ui,sans-serif}#oxGate input:focus{outline:0;border-color:#0b1e36;box-shadow:0 0 0 3px rgba(95,227,179,.35)}#oxGate button{flex:none;height:54px;padding:0 24px;border:0;border-radius:99px;background:#5fe3b3;color:#0b1e36;font:600 17px/1.2 HG,system-ui,sans-serif;cursor:pointer}
+#oxGate form{display:flex;gap:8px;margin:22px 0 0}#oxGate input{flex:1;min-width:0;height:54px;padding:0 18px;border-radius:12px;border:1px solid #bccad9;background:#fff;color:#0b1e36;font:500 17px/1.2 HG,system-ui,sans-serif}#oxGate input:focus{outline:0;border-color:#0b1e36;box-shadow:0 0 0 3px rgba(95,227,179,.35)}#oxGate button{flex:none;height:54px;padding:0 24px;border:0;border-radius:99px;background:#0b1e36;color:#fff;font:600 17px/1.2 HG,system-ui,sans-serif;cursor:pointer}
 #oxGate .g-st{min-height:1.6em;margin-top:8px;font-size:15px;color:#b4232a}#oxGate a{color:#0b1e36;font-weight:600}#oxGate .g-l{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px}
+@media(min-width:900px){html.gated #oxGate{place-items:center start;padding-left:max(24px,7vw)}}
 </style>
 <div id="oxGate" translate="no" role="dialog" aria-modal="true" aria-labelledby="oxGateH"><div class="g-card">
 <img src="logo-hell.webp" alt="Onyx" width="947" height="276">
@@ -1641,7 +1642,7 @@ var I18N = (function(){
     if (typeof BOOK === 'object' && BOOK){ var B = {"Video-Kurs":["Video course","Curso en vídeo","Cours vidéo","Curso em vídeo","Video corso"],"Lektion":["Lesson","Lección","Leçon","Lição","Lezione"],"Sprechtext":["Voiceover","Guion de voz","Voix off","Narração","Voce fuori campo"],"Szene":["Scene","Escena","Scène","Cena","Scena"],"Stimme":["Voice","Voz","Voix","Voz","Voce"],"spricht":["speaks","habla","parle","fala","parla"],"Off-Stimme":["Voiceover","Voz en off","Voix off","Voz off","Voce fuori campo"],"Auf dem Bild":["On screen","En pantalla","À l’écran","No ecrã","Sullo schermo"],"Stil für alle Clips":["Style for all clips","Estilo para todos los clips","Style pour tous les clips","Estilo para todos os clipes","Stile per tutte le clip"]}; Object.keys(B).forEach(function(k){ if (!BOOK[k]) BOOK[k] = B[k]; }); }
   })();
   (function(){ var A = [["Dein E-Book", "Your e-book", "Tu e-book", "Ton e-book", "O teu e-book", "Il tuo e-book"], ["E-BOOK", "E-BOOK", "E-BOOK", "E-BOOK", "E-BOOK", "E-BOOK"], ["Dein E-Book entsteht", "Your e-book is taking shape", "Tu e-book está tomando forma", "Ton e-book prend forme", "O teu e-book está a ganhar forma", "Il tuo e-book prende forma"], ["Schritt 1 von 5. Den richtigen Titel, das Cover und das Design macht Onyx gleich für dich.", "Step 1 of 5. Onyx will create the right title, the cover and the design for you in a moment.", "Paso 1 de 5. Onyx creará enseguida el título adecuado, la portada y el diseño.", "Étape 1 sur 5. Onyx crée tout de suite le bon titre, la couverture et le design.", "Passo 1 de 5. O Onyx cria já a seguir o título certo, a capa e o design.", "Passo 1 di 5. Onyx crea subito il titolo giusto, la copertina e il design."], ["Modul 1 ist fertig.", "Module 1 is done.", "El módulo 1 está listo.", "Le module 1 est prêt.", "O módulo 1 está pronto.", "Il modulo 1 è pronto."], ["Soll Onyx den Rest schreiben? Mit dem ganzen E-Book bekommst du:", "Should Onyx write the rest? With the full e-book you get:", "¿Escribe Onyx el resto? Con el e-book completo recibes:", "Onyx écrit la suite ? Avec l’e-book complet, tu reçois :", "O Onyx escreve o resto? Com o e-book completo recebes:", "Onyx scrive il resto? Con l’e-book completo ricevi:"], ["Alle Module mit Übungen, Beispielen und Checklisten", "All modules with exercises, examples and checklists", "Todos los módulos con ejercicios, ejemplos y checklists", "Tous les modules avec exercices, exemples et checklists", "Todos os módulos com exercícios, exemplos e checklists", "Tutti i moduli con esercizi, esempi e checklist"], ["PDF, Word und EPUB im eigenen Design", "PDF, Word and EPUB in your own design", "PDF, Word y EPUB con diseño propio", "PDF, Word et EPUB avec ton design", "PDF, Word e EPUB com design próprio", "PDF, Word ed EPUB con il tuo design"], ["Verkaufstext, Verkaufsseite und Angaben für Payhip und Co.", "Sales copy, sales page and details for Payhip and co.", "Texto de venta, página de venta y datos para Payhip y otras", "Texte de vente, page de vente et infos pour Payhip et autres", "Texto de vendas, página de vendas e dados para o Payhip e afins", "Testo di vendita, pagina di vendita e dati per Payhip e simili"], ["E-Mail-Kurs, Checklisten-Set und Video-Kurs-Plan", "Email course, checklist set and video course plan", "Curso por correo, set de checklists y plan de curso en vídeo", "Cours par e-mail, set de checklists et plan de cours vidéo", "Curso por e-mail, conjunto de checklists e plano de curso em vídeo", "Corso via email, set di checklist e piano del video corso"]]; var L = ['en','es','fr','pt','it']; A.forEach(function(r){ if (KEYS.indexOf(r[0]) >= 0) return; KEYS.push(r[0]); L.forEach(function(l, i){ if (TR[l]) TR[l].push(r[i + 1]); }); }); })();
-  (function(){ var A = [["Deine Projekte bleiben in diesem Browser.", "Your projects stay in this browser.", "Tus proyectos se quedan en este navegador.", "Tes projets restent dans ce navigateur.", "Os teus projetos ficam neste navegador.", "I tuoi progetti restano in questo browser."], ["Lade die Seite neu. Wenn es nicht hilft, schreib uns: ivo@getonyx.ch", "Reload the page. If that doesn’t help, write to ivo@getonyx.ch", "Recarga la página. Si no ayuda, escribe a ivo@getonyx.ch", "Recharge la page. Si ça n’aide pas, écris à ivo@getonyx.ch", "Recarrega a página. Se não ajudar, escreve para ivo@getonyx.ch", "Ricarica la pagina. Se non aiuta, scrivi a ivo@getonyx.ch"], ["Die KI ist gerade nicht erreichbar.", "The AI can’t be reached right now.", "La IA no está disponible ahora.", "L’IA n’est pas joignable pour le moment.", "A IA não está disponível agora.", "L’IA non è raggiungibile al momento."], ["Du kannst alles ansehen, aber im Moment nichts Neues erstellen. Versuch es später nochmal.", "You can look around, but you can’t create anything new right now. Try again later.", "Puedes mirar todo, pero ahora no puedes crear nada nuevo. Inténtalo más tarde.", "Tu peux tout regarder, mais rien créer pour le moment. Réessaie plus tard.", "Podes ver tudo, mas agora não podes criar nada novo. Tenta mais tarde.", "Puoi guardare tutto, ma ora non puoi creare nulla di nuovo. Riprova più tardi."], ["Dein Zugangscode ist nicht gültig. Lade die Seite neu und gib ihn nochmal ein.", "Your access code isn’t valid. Reload the page and enter it again.", "Tu código de acceso no es válido. Recarga la página e introdúcelo de nuevo.", "Ton code d’accès n’est pas valable. Recharge la page et saisis-le à nouveau.", "O teu código de acesso não é válido. Recarrega a página e introdu-lo de novo.", "Il tuo codice di accesso non è valido. Ricarica la pagina e inseriscilo di nuovo."], ["Der Download geht hier nicht. Versuch es in einem anderen Browser.", "The download doesn’t work here. Try another browser.", "La descarga no funciona aquí. Prueba con otro navegador.", "Le téléchargement ne marche pas ici. Essaie un autre navigateur.", "O download não funciona aqui. Tenta outro navegador.", "Il download non funziona qui. Prova un altro browser."], ["Das PDF ist fertig, aber der Download geht hier nicht. Versuch es in einem anderen Browser.", "The PDF is ready, but the download doesn’t work here. Try another browser.", "El PDF está listo, pero la descarga no funciona aquí. Prueba con otro navegador.", "Le PDF est prêt, mais le téléchargement ne marche pas ici. Essaie un autre navigateur.", "O PDF está pronto, mas o download não funciona aqui. Tenta outro navegador.", "Il PDF è pronto, ma il download non funziona qui. Prova un altro browser."], ["Gerade sind zu viele Anfragen unterwegs. Versuch es in ein paar Minuten nochmal.", "There are too many requests right now. Try again in a few minutes.", "Hay demasiadas solicitudes ahora. Inténtalo en unos minutos.", "Il y a trop de demandes en ce moment. Réessaie dans quelques minutes.", "Há demasiados pedidos agora. Tenta daqui a uns minutos.", "Ci sono troppe richieste al momento. Riprova tra qualche minuto."], ["Die KI hat diese Anfrage abgelehnt. Formuliere dein Thema etwas anders.", "The AI declined this request. Phrase your topic a little differently.", "La IA rechazó esta solicitud. Formula tu tema de otra manera.", "L’IA a refusé cette demande. Formule ton sujet autrement.", "A IA recusou este pedido. Formula o teu tema de outra forma.", "L’IA ha rifiutato questa richiesta. Formula il tema in modo diverso."], ["Die KI ist noch nicht eingerichtet. Schreib uns an ivo@getonyx.ch.", "The AI isn’t set up yet. Write to ivo@getonyx.ch.", "La IA aún no está configurada. Escribe a ivo@getonyx.ch.", "L’IA n’est pas encore configurée. Écris à ivo@getonyx.ch.", "A IA ainda não está configurada. Escreve para ivo@getonyx.ch.", "L’IA non è ancora configurata. Scrivi a ivo@getonyx.ch."], ["Das KI-Guthaben ist für diesen Monat aufgebraucht. Schreib uns an ivo@getonyx.ch.", "The AI credit for this month is used up. Write to ivo@getonyx.ch.", "El saldo de IA de este mes se ha agotado. Escribe a ivo@getonyx.ch.", "Le crédit IA de ce mois est épuisé. Écris à ivo@getonyx.ch.", "O saldo de IA deste mês esgotou-se. Escreve para ivo@getonyx.ch.", "Il credito IA di questo mese è esaurito. Scrivi a ivo@getonyx.ch."], ["So viel kostet dieses Produkt ungefähr an KI-Nutzung.", "Roughly what this product costs in AI usage.", "Lo que cuesta aproximadamente este producto en uso de IA.", "Ce que coûte environ ce produit en utilisation de l’IA.", "O que este produto custa aproximadamente em uso de IA.", "Quanto costa circa questo prodotto in uso dell’IA."]]; var L = ['en','es','fr','pt','it']; A.forEach(function(r){ var k = KEYS.indexOf(r[0]); if (k < 0){ k = KEYS.length; KEYS.push(r[0]); } L.forEach(function(l, i){ if (TR[l]) TR[l][k] = r[i + 1]; }); }); })();
+  (function(){ var A = [["Deine Projekte bleiben in diesem Browser.", "Your projects stay in this browser.", "Tus proyectos se quedan en este navegador.", "Tes projets restent dans ce navigateur.", "Os teus projetos ficam neste navegador.", "I tuoi progetti restano in questo browser."], ["Lade die Seite neu. Wenn es nicht hilft, schreib uns: ivo@getonyx.ch", "Reload the page. If that doesn’t help, write to ivo@getonyx.ch", "Recarga la página. Si no ayuda, escribe a ivo@getonyx.ch", "Recharge la page. Si ça n’aide pas, écris à ivo@getonyx.ch", "Recarrega a página. Se não ajudar, escreve para ivo@getonyx.ch", "Ricarica la pagina. Se non aiuta, scrivi a ivo@getonyx.ch"], ["Die KI ist gerade nicht erreichbar.", "The AI can’t be reached right now.", "La IA no está disponible ahora.", "L’IA n’est pas joignable pour le moment.", "A IA não está disponível agora.", "L’IA non è raggiungibile al momento."], ["Du kannst alles ansehen, aber im Moment nichts Neues erstellen. Versuch es später nochmal.", "You can look around, but you can’t create anything new right now. Try again later.", "Puedes mirar todo, pero ahora no puedes crear nada nuevo. Inténtalo más tarde.", "Tu peux tout regarder, mais rien créer pour le moment. Réessaie plus tard.", "Podes ver tudo, mas agora não podes criar nada novo. Tenta mais tarde.", "Puoi guardare tutto, ma ora non puoi creare nulla di nuovo. Riprova più tardi."], ["Dein Zugangscode ist nicht gültig. Lade die Seite neu und gib ihn nochmal ein.", "Your access code isn’t valid. Reload the page and enter it again.", "Tu código de acceso no es válido. Recarga la página e introdúcelo de nuevo.", "Ton code d’accès n’est pas valable. Recharge la page et saisis-le à nouveau.", "O teu código de acesso não é válido. Recarrega a página e introdu-lo de novo.", "Il tuo codice di accesso non è valido. Ricarica la pagina e inseriscilo di nuovo."], ["Der Download geht hier nicht. Versuch es in einem anderen Browser.", "The download doesn’t work here. Try another browser.", "La descarga no funciona aquí. Prueba con otro navegador.", "Le téléchargement ne marche pas ici. Essaie un autre navigateur.", "O download não funciona aqui. Tenta outro navegador.", "Il download non funziona qui. Prova un altro browser."], ["Das PDF ist fertig, aber der Download geht hier nicht. Versuch es in einem anderen Browser.", "The PDF is ready, but the download doesn’t work here. Try another browser.", "El PDF está listo, pero la descarga no funciona aquí. Prueba con otro navegador.", "Le PDF est prêt, mais le téléchargement ne marche pas ici. Essaie un autre navigateur.", "O PDF está pronto, mas o download não funciona aqui. Tenta outro navegador.", "Il PDF è pronto, ma il download non funziona qui. Prova un altro browser."], ["Gerade sind zu viele Anfragen unterwegs. Versuch es in ein paar Minuten nochmal.", "There are too many requests right now. Try again in a few minutes.", "Hay demasiadas solicitudes ahora. Inténtalo en unos minutos.", "Il y a trop de demandes en ce moment. Réessaie dans quelques minutes.", "Há demasiados pedidos agora. Tenta daqui a uns minutos.", "Ci sono troppe richieste al momento. Riprova tra qualche minuto."], ["Die KI hat diese Anfrage abgelehnt. Formuliere dein Thema etwas anders.", "The AI declined this request. Phrase your topic a little differently.", "La IA rechazó esta solicitud. Formula tu tema de otra manera.", "L’IA a refusé cette demande. Formule ton sujet autrement.", "A IA recusou este pedido. Formula o teu tema de outra forma.", "L’IA ha rifiutato questa richiesta. Formula il tema in modo diverso."], ["Die KI ist noch nicht eingerichtet. Schreib uns an ivo@getonyx.ch.", "The AI isn’t set up yet. Write to ivo@getonyx.ch.", "La IA aún no está configurada. Escribe a ivo@getonyx.ch.", "L’IA n’est pas encore configurée. Écris à ivo@getonyx.ch.", "A IA ainda não está configurada. Escreve para ivo@getonyx.ch.", "L’IA non è ancora configurata. Scrivi a ivo@getonyx.ch."], ["Das KI-Guthaben ist für diesen Monat aufgebraucht. Schreib uns an ivo@getonyx.ch.", "The AI credit for this month is used up. Write to ivo@getonyx.ch.", "El saldo de IA de este mes se ha agotado. Escribe a ivo@getonyx.ch.", "Le crédit IA de ce mois est épuisé. Écris à ivo@getonyx.ch.", "O saldo de IA deste mês esgotou-se. Escreve para ivo@getonyx.ch.", "Il credito IA di questo mese è esaurito. Scrivi a ivo@getonyx.ch."], ["So viel kostet dieses Produkt ungefähr an KI-Nutzung.", "Roughly what this product costs in AI usage.", "Lo que cuesta aproximadamente este producto en uso de IA.", "Ce que coûte environ ce produit en utilisation de l’IA.", "O que este produto custa aproximadamente em uso de IA.", "Quanto costa circa questo prodotto in uso dell’IA."], ["Bauplan", "Blueprint", "Plan", "Plan", "Plano", "Progetto"], ["Vier Nischen", "Four niches", "Cuatro nichos", "Quatre niches", "Quatro nichos", "Quattro nicchie"], ["den Bauplan …", "the blueprint …", "el plan …", "le plan …", "o plano …", "il progetto …"], ["Weiter zum Bauplan", "On to the blueprint", "Ir al plan", "Vers le plan", "Ir para o plano", "Vai al progetto"], ["04 · Bauplan", "04 · Blueprint", "04 · Plan", "04 · Plan", "04 · Plano", "04 · Progetto"], ["Vier Nischen für", "Four niches for", "Cuatro nichos para", "Quatre niches pour", "Quatro nichos para", "Quattro nicchie per"], ["In Arbeit", "In progress", "En curso", "En cours", "Em curso", "In corso"], ["Zur Website", "To the website", "Ir a la web", "Vers le site", "Ir para o site", "Al sito"], ["Noch kein fertiges E-Book.", "No finished e-book yet.", "Aún no hay ningún e-book terminado.", "Pas encore d’e-book terminé.", "Ainda não há nenhum e-book pronto.", "Ancora nessun e-book finito."], ["Gerade nichts in Arbeit.", "Nothing in progress right now.", "Ahora no hay nada en curso.", "Rien en cours pour le moment.", "Nada em curso de momento.", "Al momento niente in corso."], ["Nischen-Karte", "Niche map", "Mapa de nichos", "Carte des niches", "Mapa de nichos", "Mappa delle nicchie"]]; var L = ['en','es','fr','pt','it']; A.forEach(function(r){ var k = KEYS.indexOf(r[0]); if (k < 0){ k = KEYS.length; KEYS.push(r[0]); } L.forEach(function(l, i){ if (TR[l]) TR[l][k] = r[i + 1]; }); }); })();
   var LABEL = {en:'Language', de:'Sprache', es:'Idioma', fr:'Langue', pt:'Idioma', it:'Lingua'};
   var RX = PRX.map(function(s){ return new RegExp(s); });
   var maps = {}, lang = 'en', subs = [];
@@ -1948,30 +1949,7 @@ var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (window.I18N) I18N.on(function(){ if (!box.hidden) paint(); });
 })();
 
-/* ===== Screenshot notice: browsers can't block screenshots, so the Onyx mark shows up on top ===== */
-(function(){
-  var toast = null, tt = 0, bt = 0;
-  function show(){
-    if (!toast){
-      toast = document.createElement('div'); toast.className = 'shot-toast'; toast.setAttribute('role', 'status');
-      toast.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="shotg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fe3b3"/><stop offset="1" stop-color="#5fe3b3"/></linearGradient></defs><path d="M84 30A36 36 0 1 0 92 70" fill="none" stroke="url(#shotg)" stroke-width="13" stroke-linecap="round"/></svg><span><b translate="no">ONYX</b><small>© 2026 Onyx · Diese Vorschau ist geschützt.</small></span>';
-      document.body.appendChild(toast);
-    }
-    toast.classList.add('on'); document.documentElement.classList.add('shot-blur');
-    clearTimeout(tt); clearTimeout(bt);
-    bt = setTimeout(function(){ document.documentElement.classList.remove('shot-blur'); }, 2500);
-    tt = setTimeout(function(){ toast.classList.remove('on'); }, 4000);
-  }
-  function isShot(e){
-    var k = (e.key || '').toLowerCase();
-    if (k === 'printscreen' || e.code === 'PrintScreen') return true;
-    if (e.metaKey && e.shiftKey && (k === '3' || k === '4' || k === '5' || k === 's' || e.code === 'Digit3' || e.code === 'Digit4' || e.code === 'Digit5' || e.code === 'KeyS')) return true;
-    return false;
-  }
-  window.addEventListener('keydown', function(e){ if (isShot(e)) show(); }, true);
-  window.addEventListener('keyup', function(e){ if (isShot(e)) show(); }, true);
-  window.addEventListener('beforeprint', show);
-})();
+
 
 /* ===== Film: plays muted while visible, respects reduced motion ===== */
 (function(){
@@ -2133,8 +2111,9 @@ var OX = (function(){
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var ARR = '<span class="ox-arr" aria-hidden="true">→</span>';
 
+  var OXI = {"Kochen":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17h10v3H7z\"/><path d=\"M7 17c-2.2-.3-4-2-4-4.3A4 4 0 0 1 8 9a4.5 4.5 0 0 1 8 0 4 4 0 0 1 5 3.7c0 2.3-1.8 4-4 4.3\"/></svg>","Fitness":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11\"/></svg>","Fotografie":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 8h3l2-2.5h6L17 8h3v11H4z\"/><circle cx=\"12\" cy=\"13.5\" r=\"3.5\"/></svg>","Social Media":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"2.5\"/><path d=\"M12 15.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.9 1.6 1.6 0 0 1 3 .9c0 2-3 3.8-3 3.8z\"/></svg>","Finanzen":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"6.5\" rx=\"6.5\" ry=\"2.5\"/><path d=\"M5.5 6.5v5c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-5M5.5 11.5v5c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-5\"/></svg>","Sprachen":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.5 5.5h11v8h-6l-3.5 3v-3h-1.5z\"/><path d=\"M17.5 9.5h3v8H19v3l-3.5-3H10v-1.5\"/></svg>","Musik":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18V5.5l10-2v12\"/><circle cx=\"6.5\" cy=\"18\" r=\"2.5\"/><circle cx=\"16.5\" cy=\"15.5\" r=\"2.5\"/></svg>","Coaching":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/></svg>"};
   var TOPICS = [['Kochen','Rezepte, Meal-Prep, Ernährung'],['Fitness','Training, Mobility, Laufen'],['Fotografie','Produkte, Porträts, Handy'],['Social Media','Instagram, TikTok, LinkedIn'],['Finanzen','Budget, Sparen, Steuern'],['Sprachen','Lernen, Unterrichten'],['Musik','Instrument, Produktion'],['Coaching','Mindset, Karriere, Business']];
-  var STEPS = [['Skills','Was du kannst'],['Nische','Vier Wertzonen'],['Analyse','Markt und Preis'],['Charter','Titel und Module'],['Produkt','E-Book und PDF']];
+  var STEPS = [['Skills','Was du kannst'],['Nische','Vier Nischen'],['Analyse','Markt und Preis'],['Bauplan','Titel und Module'],['Produkt','E-Book und PDF']];
   var FORMATS = ['Leitfaden','Workbook','Praxis-Guide'];
   /* the e-book language decides what Claude writes and which market it thinks about */
   var BLANG = {
@@ -2329,7 +2308,7 @@ var OX = (function(){
   }
   /* ---------- cost meter: estimated tokens and CHF per product ---------- */
   var COST = {models:{'default':{name:'Claude Sonnet 5.6', inp:2, out:10}, complex:{name:'Claude Opus 5.6', inp:4, out:20}}, usdChf:0.82, asOf:'25.12.2026', cpt:3.6, overhead:400, K:4};
-  var PHASES = [['niche', 'Nischensuche'], ['analysis', 'Marktanalyse'], ['charter', 'Charter'], ['book', 'E-Book schreiben'], ['other', 'Sonstiges']];
+  var PHASES = [['niche', 'Nischensuche'], ['analysis', 'Marktanalyse'], ['charter', 'Bauplan'], ['book', 'E-Book schreiben'], ['other', 'Sonstiges']];
   function trackUsage(phase, tier, inChars, outChars){
     var p = P(); if (!p) return;
     var u = p.usage && p.usage.rows ? p.usage : (p.usage = {calls:0, rows:{}});
@@ -2442,7 +2421,7 @@ var OX = (function(){
   }
   function genCharter(){
     var p = P(), z = zone(), a = p.analysis;
-    runJob({title:'Onyx baut<br><em>die Charter …</em>', steps:[{label:'Bauplan erstellen', chars:1400, secs:20, lines:['Sucht einen griffigen Titel …', 'Formuliert ein klares Versprechen …', 'Ordnet die Module vom ersten Schritt bis zum Ergebnis …', 'Wählt ein passendes Design …', 'Letzter Feinschliff am Bauplan …']}], run:function(progress, signal){
+    runJob({title:'Onyx baut<br><em>den Bauplan …</em>', steps:[{label:'Bauplan erstellen', chars:1400, secs:20, lines:['Sucht einen griffigen Titel …', 'Formuliert ein klares Versprechen …', 'Ordnet die Module vom ersten Schritt bis zum Ergebnis …', 'Wählt ein passendes Design …', 'Letzter Feinschliff am Bauplan …']}], run:function(progress, signal){
       var prompt = 'Du bist Autor und Lektor für praktische E-Books. Entwirf die Struktur für ein E-Book im Format "' + p.format + '". Sprache des E-Books: ' + BM(p).name + '.\n\nNische: ' + z.name + '\nZielgruppe: ' + z.audience + '\nProblem: ' + z.problem + '\nPositionierung: ' + (a ? a.positioning : '') + '\nSchmerzpunkte: ' + (a ? a.pains.join('; ') : '') + '\nPreis: CHF ' + p.price + ideaRule(p) +
         '\n\nTitel griffig und konkret (höchstens 40 Zeichen), Untertitel als klares Versprechen (höchstens 90 Zeichen), genau 6 Module in logischer Reihenfolge vom ersten Schritt bis zum Ergebnis. ' + RULES() +
         '\n\nWähle ausserdem ein Design, das zum Thema und zur Zielgruppe passt und sich nicht nach Standard anfühlt: ein Layout, eine Schrift und eine Farbpalette. Kombiniere frei, die drei müssen nicht vom selben Stil sein.\nLayouts: ' + LAYOUTS.map(function(t){ return t.id + ' = ' + t.mood; }).join('; ') + '.\nSchriften: ' + FONTSETS.map(function(t){ return t.id; }).join(', ') + '.\nFarben: ' + PALETTES.map(function(t){ return t[0]; }).join(', ') + '.' +
@@ -2650,7 +2629,7 @@ var OX = (function(){
     if (p.step === 0) back = '<button class="ox-btn ox-ghost" data-act="s0back">← Zurück</button>';
     if (p.step === 0){ var same = p.niches && p.nichesKey === inputsKey(p); nx = (same ? '<button class="ox-btn ox-ghost" data-act="fwd">' + (isDirect(p) ? 'Weiter zu deiner Idee' : isSurprise(p) ? 'Zur gefundenen Nische' : 'Weiter zu den Nischen') + '</button>' : '') + '<button class="ox-btn ' + (isSurprise(p) ? 'ox-acc' : 'ox-ink') + '" data-act="next"' + (hasTopic && aiReady ? '' : ' disabled') + '>' + (isDirect(p) ? (same ? 'Neu einschätzen' : 'Genau dieses E-Book planen') : isSurprise(p) ? (same ? 'Nochmal überraschen' : 'Überrasch mich') : (same ? 'Neu suchen' : 'Nischen finden')) + ' ' + ARR + '</button>'; }
     if (p.step === 1){ var hasA = p.analysis && p.analysisFor === p.zone; nx = (isDirect(p) ? '' : '<button class="ox-btn ox-ghost" data-act="regen" title="Vier neue Nischen vorschlagen">Neue Nischen</button>') + '<button class="ox-btn ox-ink" data-act="next"' + (p.zone !== null && (aiReady || hasA) ? '' : ' disabled') + '>' + (hasA ? 'Weiter zur Analyse' : 'Analyse starten') + ' ' + ARR + '</button>'; }
-    if (p.step === 2){ var hasC = p.charter && p.charterFor === p.zone; nx = '<button class="ox-btn ox-ink" data-act="next"' + (aiReady || hasC ? '' : ' disabled') + '>' + (hasC ? 'Weiter zur Charter' : 'Charter erstellen') + ' ' + ARR + '</button>'; }
+    if (p.step === 2){ var hasC = p.charter && p.charterFor === p.zone; nx = '<button class="ox-btn ox-ink" data-act="next"' + (aiReady || hasC ? '' : ' disabled') + '>' + (hasC ? 'Weiter zum Bauplan' : 'Bauplan erstellen') + ' ' + ARR + '</button>'; }
     if (p.step === 3){
       if (isPreview(p)){ var pr0 = p.previewReady && p.book && p.book.modules[0] && p.bookKey === charterKey(p); nx = '<span class="hint">Gratis: Modul 1 als Vorschau</span><button class="ox-btn ox-ink" data-act="next"' + (aiReady || pr0 ? '' : ' disabled') + '>' + (pr0 ? 'Zur Vorschau' : 'Gratis-Vorschau erstellen') + ' ' + ARR + '</button>'; }
       else { var ready = p.built && p.bookKey === charterKey(p); nx = (p.charter && !ready && p.book ? '<span class="hint">Änderungen werden beim Schreiben übernommen</span>' : '') + '<button class="ox-btn ox-ink" data-act="next"' + (aiReady || ready ? '' : ' disabled') + '>' + (ready ? 'Zum fertigen E-Book' : 'E-Book schreiben') + ' ' + ARR + '</button>'; }
@@ -2704,7 +2683,7 @@ var OX = (function(){
       '<div class="ox-field"><label class="ox-flabel" for="oxIdeaFor">Für wen? (freiwillig)</label><input class="ox-in" id="oxIdeaFor" maxlength="80" placeholder="z. B. Hobbygärtner, die gesünder leben wollen" value="' + esc(p.ideaFor) + '"></div>' +
       '<p class="ox-note">Onyx übernimmt dein Thema genau so. Es sucht keine anderen Nischen und ändert dein Thema nicht.</p></div>' + miniCover(p) + '</div>';
     return '<div class="ox-view ox-stack ox-wizard">' + dots0(1) + '<div class="ox-head"><span class="ox-eb">01 · Skills</span><h1 class="ox-big">Was kannst<br><em>du gut?</em></h1><p>Tipp ein Thema an oder schreib dein eigenes. Dann drei kurze Fragen und Onyx sucht vier passende Nischen für dein E-Book.</p></div>' + warn +
-      '<div class="ox-tiles">' + TOPICS.map(function(t){ return '<button class="ox-tile ox-gb" data-topic="' + esc(t[0]) + '" aria-pressed="' + (p.topic === t[0] && !p.custom) + '"><span class="w">' + esc(t[0]) + '</span><span class="h">' + esc(t[1]) + '</span></button>'; }).join('') + '</div>' +
+      '<div class="ox-tiles">' + TOPICS.map(function(t){ return '<button class="ox-tile ox-gb" data-topic="' + esc(t[0]) + '" aria-pressed="' + (p.topic === t[0] && !p.custom) + '"><span class="ox-ic" aria-hidden="true">' + (OXI[t[0]] || '') + '</span><span class="w">' + esc(t[0]) + '</span><span class="h">' + esc(t[1]) + '</span></button>'; }).join('') + '</div>' +
       '<div class="ox-card"><label class="ox-flabel" for="oxCustom">Oder dein eigenes Thema</label><div class="ox-own"><input class="ox-in" id="oxCustom" maxlength="80" placeholder="z. B. Hundetraining, Excel für KMU, Gitarre für Erwachsene" value="' + esc(p.custom) + '"></div>' +
       '<div class="ox-flabel" style="margin:18px 0 10px">Stichworte (freiwillig)</div><div class="ox-tags">' + p.tags.map(function(t, i){ return '<span class="ox-tag">' + esc(t) + '<button data-untag="' + i + '" aria-label="' + esc(t) + ' entfernen">×</button></span>'; }).join('') +
       '<input id="oxTagIn" placeholder="Tippen und Enter drücken" aria-label="Stichwort hinzufügen" maxlength="40"></div></div>' + '</div>';
@@ -2719,7 +2698,7 @@ var OX = (function(){
     function py(z){ return H - M - z.demand / 100 * (H - 2 * M); }
     var dots = list.map(function(z, i){ var r = 11 + z.buyingPower / 100 * 11;
       return '<g class="dot' + (p.zone === i ? ' sel' : '') + (rank[i] === 1 && list.length > 1 ? ' best' : '') + '" data-zone="' + i + '" style="transform:translate(' + px(z).toFixed(1) + 'px,' + py(z).toFixed(1) + 'px)" tabindex="0" role="button" aria-label="Platz ' + rank[i] + ': ' + esc(z.name) + ', Gesamtwert ' + score(z) + '"><title>Platz ' + rank[i] + ' · ' + esc(z.name) + ' · Gesamtwert ' + score(z) + '</title><circle class="halo" r="' + (r * 2.6).toFixed(1) + '"/><circle class="core" r="' + r.toFixed(1) + '"/><text text-anchor="middle" dy="5">' + rank[i] + '</text></g>'; }).join('');
-    var map = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Wertzonen-Karte">' +
+    var map = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Nischen-Karte">' +
       '<rect x="' + W / 2 + '" y="' + M + '" width="' + (W / 2 - M) + '" height="' + (H / 2 - M) + '" rx="14" fill="url(#oxg)" opacity=".12"/>' +
       '<text x="' + (W - M) + '" y="' + (M - 12) + '" text-anchor="end" class="axis" style="fill:#5fe3b3">Sweet Spot ↘</text>' +
       '<line x1="' + M + '" y1="' + (H - M) + '" x2="' + (W - M) + '" y2="' + (H - M) + '" stroke="rgba(234,241,251,.25)"/><line x1="' + M + '" y1="' + M + '" x2="' + M + '" y2="' + (H - M) + '" stroke="rgba(234,241,251,.25)"/>' +
@@ -2730,9 +2709,9 @@ var OX = (function(){
         '<h3>' + (isDirect(p) ? '' : '<span class="rk">Platz ' + rank[i] + '</span>' + (best ? '<span class="rk top">Höchster Gesamtwert</span>' : '') + '<br>') + esc(z.name) + '</h3><span class="aud">' + esc(z.audience) + ' · ' + chf(z.price) + '</span>' +
         '<span class="more"><span class="why">' + esc(z.problem) + ' ' + esc(z.why) + '</span>' + m('Nachfrage', z.demand) + m('Kaufkraft', z.buyingPower) + m('Wenig Konkurrenz', z.lowCompetition) + '<span class="ox-formula">Gesamtwert ' + sc + ' = 40 % Nachfrage + 30 % Kaufkraft + 30 % wenig Konkurrenz</span></span></button>'; }).join('');
     var head = isSurprise(p) ? '<div class="ox-head"><span class="ox-eb">02 · Überraschung</span><h1 class="ox-big md">Die stärkste<br><em>Nische für dich.</em></h1><p>Onyx hat quer durch alle Bereiche gesucht und Platz 1 für dich gewählt. Du kannst direkt weiter oder eine der anderen drei nehmen. Die Zahl im Punkt ist der Platz nach Gesamtwert. Die Werte sind eine KI-Einschätzung, keine Live-Marktdaten.</p></div>' : isDirect(p) ? '<div class="ox-head"><span class="ox-eb">02 · Deine Idee</span><h1 class="ox-big md">Genau<br><em>dein E-Book.</em></h1><p>So schätzt Onyx deine Idee ein. Das Thema bleibt genau so, wie du es beschrieben hast. Die Werte sind eine KI-Einschätzung, keine Live-Marktdaten.</p></div>'
-      : '<div class="ox-head"><span class="ox-eb">02 · Nische</span><h1 class="ox-big">Vier Wertzonen für<br><em>' + esc(topicLabel(p)) + '</em></h1><p>Die Zahl im Punkt ist der Platz nach Gesamtwert: 1 ist die beste Nische. Den Gesamtwert siehst du im Kreis auf jeder Karte. Klick auf einen Punkt oder eine Karte. Die Werte sind eine KI-Einschätzung, keine Live-Marktdaten.</p></div>';
+      : '<div class="ox-head"><span class="ox-eb">02 · Nische</span><h1 class="ox-big">Vier Nischen für<br><em>' + esc(topicLabel(p)) + '</em></h1><p>Die Zahl im Punkt ist der Platz nach Gesamtwert: 1 ist die beste Nische. Den Gesamtwert siehst du im Kreis auf jeder Karte. Klick auf einen Punkt oder eine Karte. Die Werte sind eine KI-Einschätzung, keine Live-Marktdaten.</p></div>';
     return '<div class="ox-view">' + head +
-      '<div class="ox-nische"><div class="ox-scene ox-on-ink ox-map"><span class="ox-eb">Wertzonen-Karte</span>' + map + '<p class="ox-note">Oben = mehr Nachfrage. Rechts = weniger Konkurrenz. Grösse = Kaufkraft. Weil der Gesamtwert alle drei zählt, steht Platz 1 nicht immer ganz oben rechts. Eine Nische mit hoher Kaufkraft kann weiter unten liegen und trotzdem vorne sein.</p></div><div class="ox-zl">' + cards + '</div></div></div>';
+      '<div class="ox-nische"><div class="ox-scene ox-on-ink ox-map"><span class="ox-eb">Nischen-Karte</span>' + map + '<p class="ox-note">Oben = mehr Nachfrage. Rechts = weniger Konkurrenz. Grösse = Kaufkraft. Weil der Gesamtwert alle drei zählt, steht Platz 1 nicht immer ganz oben rechts. Eine Nische mit hoher Kaufkraft kann weiter unten liegen und trotzdem vorne sein.</p></div><div class="ox-zl">' + cards + '</div></div></div>';
     function m(l, v){ return '<span class="ox-metric"><span>' + l + '</span><span class="ox-meter"><i data-w="' + v + '"></i></span><b>' + v + '</b></span>'; }
   }
   function personaHtml(p, z, a){
@@ -2778,7 +2757,7 @@ var OX = (function(){
   }
   function vCharter(){
     var p = P(), c = p.charter;
-    return '<div class="ox-view"><div class="ox-head"><span class="ox-eb">04 · Charter</span><h1 class="ox-big">Gib ihm<br><em>Form.</em></h1><p>Das ist der Bauplan deines E-Books. Ändere Titel, Versprechen und Module, das Cover passt sich sofort an. Module kannst du mit der Maus verschieben.</p></div>' +
+    return '<div class="ox-view"><div class="ox-head"><span class="ox-eb">04 · Bauplan</span><h1 class="ox-big">Gib ihm<br><em>Form.</em></h1><p>Das ist der Bauplan deines E-Books. Ändere Titel, Versprechen und Module, das Cover passt sich sofort an. Module kannst du mit der Maus verschieben.</p></div>' +
       '<div class="ox-charter"><div class="ox-stack"><div class="ox-card ox-stack"><div class="ox-field"><label class="ox-flabel" for="oxT">Titel</label><input class="ox-in title" id="oxT" value="' + esc(c.title) + '" maxlength="48"></div>' +
       '<div class="ox-field"><label class="ox-flabel" for="oxS">Versprechen</label><input class="ox-in" id="oxS" value="' + esc(c.subtitle) + '" maxlength="110"></div>' +
       '<div class="ox-field"><span class="ox-flabel">Format</span><div class="ox-fmt" role="group" aria-label="Format">' + FORMATS.map(function(f){ return '<button data-format="' + f + '" aria-pressed="' + (p.format === f) + '">' + f + '</button>'; }).join('') + '</div></div></div>' +
@@ -5029,6 +5008,93 @@ html:not(.pg-home) .topbar .bar{background:rgba(248,250,252,.86);backdrop-filter
 })();
 </script>
 <script src="GLTFLoader.js"></script>
-<script src="onyx-book-model.js"></script>
 <script src="onyx-book.js"></script>
+<style>
+/* ===== App in the website's style: Anton headlines, mono labels, clear step bar, product tabs ===== */
+@font-face{font-family:OxUI;src:url(fonts/instrument-400.ttf) format("truetype");font-weight:300 450;font-display:swap}
+@font-face{font-family:OxUI;src:url(fonts/instrument-600.ttf) format("truetype");font-weight:500 900;font-display:swap}
+@font-face{font-family:OxA;src:url(fonts/anton.ttf) format("truetype");font-display:swap}
+@font-face{font-family:OxM;src:url(fonts/dmmono-400.ttf) format("truetype");font-display:swap}
+.ox,.legal,.lang,.lmenu{--body:OxUI,system-ui,sans-serif;--display:OxUI,system-ui,sans-serif}
+.ox .ox-big{font-family:OxA,Impact,sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:0!important;line-height:1.04!important;padding-top:.04em;font-size:clamp(3rem,5.6vw,5.6rem)}
+.ox .ox-big.md{font-size:clamp(2.6rem,4.6vw,4.6rem)}
+.ox .ox-big em.long{font-size:.62em}
+.ox .ox-eb{font:400 12px/1.3 OxM,monospace!important;letter-spacing:.14em;text-transform:uppercase}
+.ox-crumbs .ox-eb,#oxStepLabel,#oxSegs,.ox .ox-stepsbox{display:none!important}
+.ox .ox-crumbs .name{font:400 26px/1.25 OxA,Impact,sans-serif!important;text-transform:uppercase;letter-spacing:.01em}
+.ox-top{row-gap:14px!important}
+.ox-stepper{grid-column:1/-1;list-style:none;margin:0;padding:0;display:flex;gap:6px}
+.ox-stepper li{flex:1;min-width:0}
+.ox-stepper button{width:100%;height:48px;display:flex;align-items:center;gap:10px;padding:0 14px 0 9px;border-radius:999px;background:#eef1f5;color:#56637a;font:600 14.5px/1 OxUI,sans-serif;text-align:left;transition:background-color .2s,color .2s;cursor:pointer;border:0}
+.ox-stepper button:hover:not([disabled]){background:#e2e8ef;color:#0b1e36}
+.ox-stepper .n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#0b1e36;font:400 16px/1 OxA,Impact,sans-serif}
+.ox-stepper .l{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ox-stepper li.done button{background:#e3f7ef;color:#0b1e36}
+.ox-stepper li.done .n{background:#5fe3b3;font:700 14px/1 OxUI,sans-serif}
+.ox-stepper li.cur button{background:#0b1e36;color:#fff}
+.ox-stepper li.cur .n{background:#5fe3b3;color:#0b1e36}
+.ox-stepper button[disabled]{cursor:default}
+.ox-stepper li:not(.done):not(.cur) button[disabled]{opacity:.6}
+@media(max-width:760px){.ox-stepper li{flex:0 0 48px}.ox-stepper li.cur{flex:1}.ox-stepper li:not(.cur) .l{display:none}.ox-stepper li:not(.cur) button{padding:0;justify-content:center}}
+/* sidebar */
+.ox .ox-side .ox-new{background:#0b1e36!important;color:#fff!important;border-radius:999px;min-height:48px;font:600 15px/1 OxUI,sans-serif}
+.ox .ox-side .ox-new:hover{background:#163257!important}
+.ox .ox-close{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:0!important;border-radius:999px;background:#fff;color:#0b1e36!important;font:600 13.5px/1 OxUI,sans-serif!important;box-shadow:inset 0 0 0 1px #d3dde8;text-decoration:none}
+.ox .ox-close:before{content:"←";font-weight:400}
+.ox .ox-close:hover{box-shadow:inset 0 0 0 1px #0b1e36}
+.ox-prods h4{font:400 12px/1.3 OxM,monospace;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+.ox-ptabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:#dfe7ef;margin:0 0 8px}
+.ox-ptabs button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;border:0;border-radius:999px;background:none;color:#56637a;font:600 13.5px/1 OxUI,sans-serif;cursor:pointer}
+.ox-ptabs button[aria-pressed="true"]{background:#fff;color:#0b1e36;box-shadow:0 1px 3px rgba(11,30,54,.12)}
+.ox-ptabs i{font-style:normal;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:rgba(11,30,54,.08);display:inline-grid;place-items:center;font:500 11.5px/1 OxM,monospace}
+.ox-ptabs button[aria-pressed="true"] i{background:#5fe3b3;color:#0b1e36}
+.ox .ox-plist{max-height:none}
+.ox-pempty{margin:6px 4px;font-size:13.5px;color:#56637a}
+</style>
+<script>
+/* step bar and product tabs, built from the app's own sidebar so the logic stays in one place */
+window.addEventListener('load', function(){
+  var $ = function(i){ return document.getElementById(i); }, top = document.querySelector('.ox-top'), rail = $('oxRail'), plist = $('oxPlist');
+  if (!top || !rail || !plist) return;
+  var T = function(x){ return window.I18N && I18N.t ? I18N.t(x) : x; };
+  var st = document.createElement('ol'); st.className = 'ox-stepper'; st.setAttribute('aria-label', 'Schritte'); top.appendChild(st);
+  var last = '';
+  function paint(){
+    var html = [].map.call(rail.querySelectorAll('button'), function(b, i){
+      var lab = b.querySelector('b'), done = b.classList.contains('done'), cur = b.getAttribute('aria-current') === 'step';
+      return '<li class="' + (done ? 'done' : '') + (cur ? ' cur' : '') + '"><button type="button" data-i="' + i + '"' + (b.disabled ? ' disabled' : '') + (cur ? ' aria-current="step"' : '') + '><span class="n">' + (done ? '✓' : (i + 1)) + '</span><span class="l">' + (lab ? lab.textContent : '') + '</span></button></li>';
+    }).join('');
+    if (html !== last){ last = html; st.innerHTML = html; }
+  }
+  st.addEventListener('click', function(e){ var b = e.target.closest('button[data-i]'); if (!b || b.disabled) return; var r = rail.querySelectorAll('button')[+b.getAttribute('data-i')]; if (r && !r.disabled) r.click(); });
+  new MutationObserver(paint).observe(rail, {childList:true, subtree:true, attributes:true, characterData:true}); paint();
+  /* product tabs: started and finished */
+  var tabs = document.createElement('div'); tabs.className = 'ox-ptabs'; tabs.setAttribute('role', 'group');
+  tabs.innerHTML = '<button type="button" data-t="w" aria-pressed="true">In Arbeit <i>0</i></button><button type="button" data-t="d" aria-pressed="false">Fertig <i>0</i></button>';
+  plist.parentNode.insertBefore(tabs, plist);
+  var empty = document.createElement('p'); empty.className = 'ox-pempty'; plist.parentNode.insertBefore(empty, plist.nextSibling);
+  var tab = 'w', sig = '';
+  function filt(follow){
+    var lis = plist.querySelectorAll('li'), n = {w:0, d:0}, curTab = null;
+    lis.forEach(function(li){ var d = !!li.querySelector('.ox-pill.ok'); n[d ? 'd' : 'w']++; if (li.querySelector('[aria-current="true"]')) curTab = d ? 'd' : 'w'; li.setAttribute('data-k', d ? 'd' : 'w'); });
+    if (follow && curTab) tab = curTab;
+    lis.forEach(function(li){ li.style.display = li.getAttribute('data-k') === tab ? '' : 'none'; });
+    tabs.querySelectorAll('button').forEach(function(b){ var k = b.getAttribute('data-t'); b.setAttribute('aria-pressed', String(k === tab)); b.querySelector('i').textContent = n[k]; });
+    empty.textContent = n[tab] ? '' : T(tab === 'd' ? 'Noch kein fertiges E-Book.' : 'Gerade nichts in Arbeit.');
+  }
+  tabs.addEventListener('click', function(e){ var b = e.target.closest('button[data-t]'); if (!b) return; tab = b.getAttribute('data-t'); filt(false); });
+  new MutationObserver(function(){ var s = plist.innerHTML.length + ':' + plist.children.length + ':' + (plist.querySelector('[aria-current="true"]') || {}).textContent; if (s !== sig){ sig = s; filt(true); } }).observe(plist, {childList:true, subtree:true});
+  filt(true);
+  var c = $('oxClose'); if (c && /Website/.test(c.textContent)) c.textContent = T('Zur Website');
+  if (window.I18N && I18N.on) I18N.on(function(){ filt(false); var c2 = $('oxClose'); if (c2) c2.textContent = T('Zur Website'); });
+});
+</script>
+<style>
+.ox .ox-tile{align-content:space-between!important}
+.ox .ox-ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#e3f7ef;color:#0b1e36;margin-bottom:14px}
+.ox .ox-ic svg{width:24px;height:24px}
+.ox .ox-tile[aria-pressed="true"] .ox-ic{background:#5fe3b3}
+.ox .ox-tile[aria-pressed="true"] .w{background:none!important;color:#fff!important;-webkit-text-fill-color:#fff}
+@media(max-width:760px){.ox .ox-ic{width:38px;height:38px;border-radius:12px;margin-bottom:10px}.ox .ox-ic svg{width:20px;height:20px}.ox .ox-tile .w{font-size:1.3rem}}
+</style>
 </body></html>
